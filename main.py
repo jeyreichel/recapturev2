@@ -7,6 +7,8 @@ from pydantic import BaseModel
 from app.solution import Solution
 from app.settings import CAPTCHA_DEMO_URL
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 origins = [
